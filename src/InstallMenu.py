@@ -5,7 +5,7 @@ import random
 import sys
 
 os.system("clear")
-os.system("cd && cd AllHackingTools && bash src/LiteLogo.sh")
+os.system("bash src/LiteLogo.sh")
 
 print("")
 print("  \033[1;34m[01] \033[1;36;40mDefault  -  Standart installing and default")
@@ -16,10 +16,10 @@ op=int(raw_input("1nStall: "))
 
 if(op==1):
  os.system("clear")
- os.system("cd && cd AllHackingTools && bash Files/Modules.sh")
+ os.system("bash Files/Modules.sh")
 elif(op==2):
  os.system("clear")
- os.system("cd && cd AllHackingTools && bash Files/CodedModules.sh")
+ os.system("bash Files/CodedModules.sh")
 elif(op==2):
  time.sleep(0.2)
  print("\033[1;31;40mQuiting AllHackingTool Installer...")

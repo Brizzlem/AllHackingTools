@@ -5,7 +5,7 @@ import random
 import sys
 
 os.system("clear")
-os.system("cd && cd AllHackingTools && clear && bash Logo.sh")
+os.system("clear && bash Logo.sh")
 
 print("  \033[1;34m[ 01 ] >> \033[1;36;40mAstraNmap - Security scanner used to find hosts and services on a computer network")
 print("  \033[1;34m[ 02 ] >> \033[1;36;40mRed Hawk - Information Gathering, Vulnerability Scanning and Crawling")
@@ -18,43 +18,43 @@ print("  \033[1;34m[ 08 ] >> \033[1;36;40mEasymap - Nmap Shortcut")
 print("  \033[1;34m[ 09 ] >> \033[1;36;40mExit System")
 print("  \033[1;34m[ 10 ] >> \033[1;36;40mBack To MainMenu")
 
-op=int(raw_input("1nf0rmatI0n: "))
+op=int(input("1nf0rmatI0n: "))
 
 if(op==1):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd AstraNmap && bash astranmap.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd AstraNmap && bash astranmap.sh && cd .. && python3 MainMenu.py")
 elif(op==8):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd Easymap && php easymap.php && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd Easymap && php easymap.php && cd .. && python3 MainMenu.py")
 elif(op==3):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd weeman && python2 weeman.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd weeman && python2 weeman.py && cd .. && python3 MainMenu.py")
 elif(op==2):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd RED_HAWK && php rhawk.php && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd RED_HAWK && php rhawk.php && cd .. && python3 MainMenu.py")
 elif(op==4):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd TM-scanner && python2 tmscanner.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd TM-scanner && python2 tmscanner.py && cd .. && python3 MainMenu.py")
 elif(op==7):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd MaxSubdoFinder && python2 maxteroit.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd MaxSubdoFinder && python2 maxteroit.py && cd .. && python3 MainMenu.py")
 elif(op==6):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd sqlmap-dev && python sqlmap.py -wizard && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd sqlmap-dev && python sqlmap.py -wizard && cd .. && python3 MainMenu.py")
 elif(op==5):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd rang3r && python2 rang3r.py --ip 192.168.0.1 && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd rang3r && python2 rang3r.py --ip 192.168.0.1 && cd .. && python3 MainMenu.py")
 elif(op==9):
  time.sleep(0.2)
  print("\033[1;31;40mQuiting System...")
  sys.exit()
 elif(op==10):
- os.system("cd")
- os.system("cd AllHackingTool")
- os.system("python2 MainMenu.py")
+
+
+ os.system("python3 MainMenu.py")
 else:
  print("\033[1;31;40mInvalid input. Reloading Tools") 
  time.sleep(1.6)
- os.system("cd")
- os.system("cd AllHackingTools")
- os.system("python2 Files/AnalistickMenu.py")
+
+
+ os.system("python3 Files/AnalistickMenu.py")

@@ -5,7 +5,7 @@ import random
 import sys
 
 os.system("clear")
-os.system("cd && cd AllHackingTools && clear && bash Logo.sh")
+os.system("clear && bash Logo.sh")
 
 print("  \033[1;34m[ 01 ] >> \033[1;36;40mSMS-Bomber-300 - bomber for 300 services")
 print("  \033[1;34m[ 02 ] >> \033[1;36;40mAnon-SMS - Send Messages Anonymously")
@@ -16,38 +16,38 @@ print("  \033[1;34m[ 06 ] >> \033[1;36;40mEmailPySpam - A python 3+ program to s
 print("  \033[1;34m[ 07 ] >> \033[1;36;40mExit System - log out AllHackingTools")
 print("  \033[1;34m[ 08 ] >> \033[1;36;40mBack To MainMenu")
 
-op=int(raw_input("SpymER: "))
+op=int(input("SpymER: "))
 
 if(op==1):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd SMS-Bomber-300-Free && python SMS-Bomber.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd SMS-Bomber-300-Free && python SMS-Bomber.py && cd .. && python3 MainMenu.py")
 elif(op==2):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd Anon-SMS && bash Run.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd Anon-SMS && bash Run.sh && cd .. && python3 MainMenu.py")
 elif(op==3):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd spymer && python spammer.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd spymer && python spammer.py && cd .. && python3 MainMenu.py")
 elif(op==4):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd AresBomb && python boom.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd AresBomb && python boom.py && cd .. && python3 MainMenu.py")
 elif(op==5):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd TBomb && ./TBomb.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd TBomb && ./TBomb.sh && cd .. && python3 MainMenu.py")
 elif(op==6):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd emailpyspam && cd main && python3 emailspam.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd emailpyspam && cd main && python2 emailspam.py && cd .. && cd .. && python3 MainMenu.py")
 elif(op==7):
  time.sleep(0.2)
  print("\033[1;31;40mQuiting System...")
  sys.exit()
 elif(op==8):
- os.system("cd")
- os.system("cd AllHackingTools")
- os.system("python2 MainMenu.py")
+
+
+ os.system("python3 MainMenu.py")
 else:
  print("\033[1;31;40mInvalid input. Reloading Tools") 
  time.sleep(1.6)
- os.system("cd")
- os.system("cd AllHackingTools")
- os.system("python2 Files/SpamMenu.py")
+
+
+ os.system("python3 Files/SpamMenu.py")
  
