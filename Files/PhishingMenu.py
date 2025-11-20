@@ -5,7 +5,7 @@ import random
 import sys
 
 os.system("clear")
-os.system("cd && cd AllHackingTools && clear && bash Logo.sh")
+os.system("clear && bash Logo.sh")
 
 print("  \033[1;34m[ 01 ] >> \033[1;36;40mZphisher - An automated phishing tool with 30+ templates")
 print("  \033[1;34m[ 02 ] >> \033[1;36;40mShellphish - Modded version of shellphish")
@@ -22,43 +22,43 @@ print("  \033[1;34m[ 12 ] >> \033[1;36;40mPyPhisher - Easy to use phishing tool 
 print("  \033[1;34m[ 13 ] >> \033[1;36;40mExit System - log out AllHackingTools")
 print("  \033[1;34m[ 14 ] >> \033[1;36;40mBack To MainMenu")
 
-op=int(raw_input("Phish1ng: "))
+op=int(input("Phish1ng: "))
 
 if(op==1):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd zphisher && bash zphisher.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd zphisher && bash zphisher.sh && cd .. && python3 MainMenu.py")
 elif(op==2):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd ShellPhish && bash shellphish.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd ShellPhish && bash shellphish.sh && cd .. && python3 MainMenu.py")
 elif(op==3):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd saycheese && bash saycheese.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd saycheese && bash saycheese.sh && cd .. && python3 MainMenu.py")
 elif(op==4):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd BlackPhish && sudo python3 blackphish.py && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd BlackPhish && sudo python2 blackphish.py && cd .. && python3 MainMenu.py")
 elif(op==5):
  os.system("clear")
- os.system("cd && cd AllHackingTools && bash Castom/userrecon.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("bash Castom/userrecon.sh && python3 MainMenu.py")
 elif(op==6):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd Mask-Phish.Termux && bash Mask-Phish.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd Mask-Phish.Termux && bash Mask-Phish.sh && cd .. && python3 MainMenu.py")
 elif(op==7):
  os.system("clear")
- os.system("cd && cd AllHackingTools")
+ os.system("")
  print("Open a second window in Termux and run ngrok on port 8080: ./ngrok http 8080")
  time.sleep(1.4)
  print("Warning AllHackingTools has already downloaded ngrok")
  time.sleep(2.3)
- os.system("cd && cd AllHackingTools && cd seeker && python3 seeker.py -t manual && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd seeker && python2 seeker.py -t manual && cd .. && python3 MainMenu.py")
 elif(op==8):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd AIOPhish && bash aiophish.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd AIOPhish && bash aiophish.sh && cd .. && python3 MainMenu.py")
 elif(op==9):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd I-See-You && ./ISeeYou.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd I-See-You && ./ISeeYou.sh && cd .. && python3 MainMenu.py")
 elif(op==10):
  os.system("clear")
- os.system("cd && cd AllHackingTools && cd blackeye && bash blackeye.sh && cd && cd AllHackingTools && python2 MainMenu.py")
+ os.system("cd blackeye && bash blackeye.sh && cd .. && python3 MainMenu.py")
 elif(op==11):
  os.system("clear")
  os.system("NPhish")
@@ -70,13 +70,13 @@ elif(op==13):
  print("\033[1;31;40mQuiting System...")
  sys.exit()
 elif(op==14):
- os.system("cd")
- os.system("cd AllHackingTools")
- os.system("python2 MainMenu.py")
+
+
+ os.system("python3 MainMenu.py")
 else:
  print("\033[1;31;40mInvalid input. Reloading Tools") 
  time.sleep(1.6)
- os.system("cd")
- os.system("cd AllHackingTools")
- os.system("python2 Files/PhishingMenu.py")
+
+
+ os.system("python3 Files/PhishingMenu.py")
  

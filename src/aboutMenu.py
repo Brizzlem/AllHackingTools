@@ -5,7 +5,7 @@ import random
 import sys
 
 os.system("clear")
-os.system("cd && cd AllHackingTools")
+os.system("")
 os.system("bash Logo.sh")
 os.system("bash src/MenuA.sh")
 
@@ -20,7 +20,7 @@ op=int(raw_input("Options: "))
 
 if(op==1):
  os.system("cd")
- os.system("cd AllHackingTool && bash src/Inf.sh")
+ os.system("bash src/Inf.sh")
  os.system("python2 MainMenu.py")
 elif(op==2):
  print("\033[1;31;40mRebooting system...")
@@ -36,6 +36,6 @@ else:
  print("\033[1;31;40mInvalid input. Back To MainMenu...")
  time.sleep(1)
  os.system("cd")
- os.system("cd AllHackingTool")
+
  os.system("python2 MainMenu.py")
  
